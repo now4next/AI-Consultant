@@ -2642,6 +2642,34 @@
         "왜 감사에서는 보이지 않았나",
         "우리가 쥔 것은 무엇인가"
       ]
+    },
+    {
+      "vol": 98,
+      "file": "insight-vol-98.html",
+      "dir": "vol-98",
+      "title": "대조군이 사라졌다",
+      "sub": "일을 다 끝낸 개발자들은 20% 빨라졌다고 답했다. 기록은 19% 느려졌다고 말했다. 1년 뒤 다시 재려 했을 때는 비교할 쪽을 모으지 못했다.",
+      "eyebrow": "Vol. 98 · The Vanishing Control Group",
+      "source": "Joel Becker·Nate Rush·Beth Barnes·David Rein, Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity(METR, arXiv:2507.09089, 2025) · Becker·Rush·Cunningham·Rein·Mahamud, We are Changing our Developer Productivity Experiment Design(METR, 2026.2.24)",
+      "cat": "성찰",
+      "tag": "#성찰 · The Vanishing Control Group",
+      "readTime": "10분",
+      "desc": "끝낸 사람들은 빨라졌다고 답했고 기록은 반대였다. 다시 재려 했을 때는 비교할 쪽이 없었다.",
+      "tags": "#기준선 #자기보고 #측정설계",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#1f2630",
+        "c2": "#0b0e13",
+        "accent": "#c9b68f",
+        "motif": "nocontrol",
+        "sub": "견줄 쪽이<br>남아 있지 않다",
+        "src": "원전 · METR(2025) · 설계 변경 공지(2026)"
+      },
+      "questions": [
+        "끝낸 사람도 왜 몰랐나",
+        "다시 쟀더니 어떻게 됐나",
+        "우리는 지금 무엇을 해야 하나"
+      ]
     }
   ]
 }
