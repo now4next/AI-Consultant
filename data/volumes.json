@@ -2950,6 +2950,34 @@
         "기록은 무엇을 보여 줬나",
         "무엇이 비싸졌나"
       ]
+    },
+    {
+      "vol": 109,
+      "file": "insight-vol-109.html",
+      "dir": "vol-109",
+      "title": "벗으면 남지 않았다",
+      "sub": "컨설턴트 487명이 자기 기술 밖의 데이터 과학 과제를 해냈다. 도구를 치우고 다시 물었더니 아는 것이 늘어 있지 않았다.",
+      "eyebrow": "Vol. 109 · The Exoskeleton",
+      "source": "Emma Wiles·Lisa Krayer·Francois Candelon 외, Generative AI and the temporary upskilling of knowledge workers(Nature Human Behaviour, 2026)",
+      "cat": "성장",
+      "tag": "#성장 · The Exoskeleton",
+      "readTime": "9분",
+      "desc": "자기 기술 밖의 과제를 해냈다. 도구를 치우고 다시 물으니 아는 것은 늘어 있지 않았다.",
+      "tags": "#역량개발 #의존 #외골격",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#1e2a26",
+        "c2": "#0a110f",
+        "accent": "#cab98c",
+        "motif": "exo",
+        "sub": "틀을 두른 높이와<br>틀을 벗은 높이",
+        "src": "원전 · Nature Human Behaviour(2026)"
+      },
+      "questions": [
+        "그들은 무엇을 해냈나",
+        "도구를 치우자 무엇이 남았나",
+        "우리는 어떻게 적어야 하나"
+      ]
     }
   ]
 }

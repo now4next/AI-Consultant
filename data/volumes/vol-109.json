@@ -1,0 +1,49 @@
+{
+  "vol": 109,
+  "title": "벗으면 남지 않았다",
+  "sub": "컨설턴트 487명이 자기 기술 밖의 데이터 과학 과제를 해냈다. 도구를 치우고 다시 물었더니 아는 것이 늘어 있지 않았다.",
+  "eyebrow": "Vol. 109 · The Exoskeleton",
+  "kicker": "Wiles·Krayer·Candelon 외 · Nature Human Behaviour, 2026",
+  "koLead": "입으면 들어 올리고<br>벗으면<br><em>원래 높이로 돌아온다</em>",
+  "koSub": "저자들이 쓴 말은 외골격이다. 생성형 AI는 사람이 새 기술에 손댈 때 능력을 실제로 키워 준다. 다만 그 이득은 도구를 계속 쓰는 동안에만 유지된다.",
+  "deck": "과제 선정이 이 실험의 핵심이다. <em>ChatGPT 혼자서는 풀 수 없는</em> 데이터 과학 과제를 골랐다. 그래서 점수가 올랐다는 것은 사람과 도구의 조합이 실제로 일을 해냈다는 뜻이다.",
+  "pillars": [
+    ["It Worked", "해냈다"],
+    ["And Then It Was Gone", "치우자 사라졌다"],
+    ["Two Columns", "두 칸으로 적는다"]
+  ],
+  "sourceTitle": "Capability Is Not Knowledge",
+  "source": "Emma Wiles·Lisa Krayer·Francois Candelon 외, Generative AI and the temporary upskilling of knowledge workers(Nature Human Behaviour, 2026)",
+  "cover": {
+    "kind": "gcover",
+    "c1": "#1e2a26",
+    "c2": "#0a110f",
+    "accent": "#cab98c",
+    "motif": "exo",
+    "sub": "틀을 두른 높이와<br>틀을 벗은 높이",
+    "src": "원전 · Nature Human Behaviour(2026)"
+  },
+  "takeaway": {
+    "h3": "할 수 있게 된 것과<br><em>알게 된 것은 다르다</em>",
+    "p1": "조직은 앞쪽을 보고 뒤쪽을 가정한다. 우리 사람들이 이제 이 일을 한다는 보고를 받으면 그 역량이 사람 안에 들어왔다고 읽는다. 이 실험에서 그 가정은 성립하지 않았다.",
+    "p2": "그렇다고 외골격이 가짜라는 뜻은 아니다. 들어 올린 무게는 진짜다. 다만 장부에 적을 때 칸을 나눠야 한다. 도구가 있을 때 할 수 있는 일과 도구가 없을 때 할 수 있는 일은 서로 다른 자산이다.",
+    "sig": "Nature Human Behaviour · 2026"
+  },
+  "home": {
+    "tldr": [
+      "경영 컨설턴트 487명을 대상으로 한 무작위 시험이다. 처치군에 ChatGPT 접근권과 사용 교육을 주고, 그들의 기술 범위 밖에 있는 데이터 과학 과제를 풀게 했다. 그 과제는 ChatGPT가 단독으로는 풀 수 없는 것들이었다.",
+      "처치군은 세 과제에서 대조군보다 높은 점수를 받았다. 다만 전문 데이터 과학자만큼 해냈다는 가설은 기각됐다.",
+      "실험이 끝난 뒤 도구 없이 기술 질문에 답하게 했더니 처치군이 더 낫다는 증거가 없었다. 드러난 기술적 능력이 지식의 습득을 뜻하지는 않는다는 결론이다."
+    ],
+    "readTime": "9분",
+    "tags": "#역량개발 #의존 #외골격",
+    "cat": "성장",
+    "tag": "#성장 · The Exoskeleton",
+    "desc": "자기 기술 밖의 과제를 해냈다. 도구를 치우고 다시 물으니 아는 것은 늘어 있지 않았다."
+  },
+  "questions": [
+    "그들은 무엇을 해냈나",
+    "도구를 치우자 무엇이 남았나",
+    "우리는 어떻게 적어야 하나"
+  ]
+}
