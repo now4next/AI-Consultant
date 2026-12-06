@@ -2782,6 +2782,34 @@
         "자료는 무엇을 말했나",
         "왜 같은 신호가 다르게 읽히나"
       ]
+    },
+    {
+      "vol": 103,
+      "file": "insight-vol-103.html",
+      "dir": "vol-103",
+      "title": "빈 양식은 돌아오지 않았다",
+      "sub": "사전등록한 가설 5,057개 가운데 9년 가까이 지나 결과가 공개된 것은 42%였다. 무엇이 그 결과를 돌아오게 하는지도 실험으로 쟀다.",
+      "eyebrow": "Vol. 103 · Missing Results",
+      "source": "Fernando Hoces de la Guardia·Edward Miguel·Gufran Pathan·Akash Shaji·Viviane Helena Silva da Rocha·Erik Ø. Sørensen·Bertil Tungodden, Beyond Publication Bias: Characterizing and Understanding Missing Results in Economics(NBER Working Paper 36044, 2026)",
+      "cat": "판단",
+      "tag": "#판단 · Missing Results",
+      "readTime": "10분",
+      "desc": "사전등록 가설의 42%만 결과가 돌아왔다. 돌아오게 만든 것은 채워 보낸 양식이었다.",
+      "tags": "#미보고 #집계단위 #기록",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#1e2430",
+        "c2": "#0a0d13",
+        "accent": "#c8b48c",
+        "motif": "prefilled",
+        "sub": "비워 보내면 비어 돌아오고<br>채워 보내면 고쳐 온다",
+        "src": "원전 · NBER WP36044(2026)"
+      },
+      "questions": [
+        "무엇이 사라졌나",
+        "숨긴 것이 아니라면 무엇인가",
+        "무엇이 돌아오게 했나"
+      ]
     }
   ]
 }
