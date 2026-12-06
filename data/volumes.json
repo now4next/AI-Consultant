@@ -2670,6 +2670,34 @@
         "다시 쟀더니 어떻게 됐나",
         "우리는 지금 무엇을 해야 하나"
       ]
+    },
+    {
+      "vol": 99,
+      "file": "insight-vol-99.html",
+      "dir": "vol-99",
+      "title": "반대파가 시험한 쪽이 오래갔다",
+      "sub": "지지하는 사람들이 통과시킨 파일럿은 대체로 성공했고, 그 제품이 나중에 더 막혔다. 무엇을 시험할지 고르는 순간에 답이 상당 부분 정해져 있었다.",
+      "eyebrow": "Vol. 99 · Innovation Is Endogenous to Selection",
+      "source": "Rebecca Karp, Crossing the Design–Use Divide: How Organizations Select Innovations to Adopt(Administrative Science Quarterly, OnlineFirst 2026, DOI 10.1177/00018392261493079)",
+      "cat": "전략",
+      "tag": "#전략 · Innovation Is Endogenous to Selection",
+      "readTime": "10분",
+      "desc": "지지파가 통과시킨 파일럿은 성공했고 나중에 더 막혔다. 범위를 정한 회의가 결정을 내린 회의였다.",
+      "tags": "#파일럿 #도입결정 #범위",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#1c2733",
+        "c2": "#090d13",
+        "accent": "#c7b48d",
+        "motif": "scoped",
+        "sub": "시험할 칸을 그리고<br>그 칸을 통과한다",
+        "src": "원전 · Karp, ASQ(2026)"
+      },
+      "questions": [
+        "파일럿은 무엇을 시험하나",
+        "위원회는 무엇을 손질했나",
+        "왜 반대파 쪽이 오래갔나"
+      ]
     }
   ]
 }
