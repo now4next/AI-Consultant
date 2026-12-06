@@ -2698,6 +2698,34 @@
         "위원회는 무엇을 손질했나",
         "왜 반대파 쪽이 오래갔나"
       ]
+    },
+    {
+      "vol": 100,
+      "file": "insight-vol-100.html",
+      "dir": "vol-100",
+      "title": "기록은 또렷해지고 창고는 비었다",
+      "sub": "1492년 명나라는 변방 보급을 상인에게서 국가 릴레이 체계로 옮겼다. 누가 넘기고 누가 받았는지는 또렷해졌고, 전투 승률은 떨어졌다.",
+      "eyebrow": "Vol. 100 · Bureaucratic Rigidity",
+      "source": "Jingjing Chen·Jianlei Han·Shing-Yi Wang·Yongxiang Wang, Bureaucratic Rigidity and Battle Outcomes: Evidence from Military Logistics in the Ming Dynasty(NBER Working Paper 36049, 2026)",
+      "cat": "역사",
+      "tag": "#역사 · Bureaucratic Rigidity",
+      "readTime": "11분",
+      "desc": "인계점마다 기록이 남게 했더니 추적은 쉬워지고 변방 창고는 비었다. 1492년 명나라.",
+      "tags": "#인계 #재량 #책임추적",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#2a2520",
+        "c2": "#100d0a",
+        "accent": "#cfbb93",
+        "motif": "relay",
+        "sub": "끝까지 가는 길과<br>경계마다 끊기는 길",
+        "src": "원전 · NBER WP36049(2026)"
+      },
+      "questions": [
+        "두 체계는 무엇이 달랐나",
+        "1492년에 무엇이 바뀌었나",
+        "그 값은 언제 청구되나"
+      ]
     }
   ]
 }
