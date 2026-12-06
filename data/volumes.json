@@ -2726,6 +2726,34 @@
         "1492년에 무엇이 바뀌었나",
         "그 값은 언제 청구되나"
       ]
+    },
+    {
+      "vol": 101,
+      "file": "insight-vol-101.html",
+      "dir": "vol-101",
+      "title": "과신이 다음 성과를 맞혔다",
+      "sub": "자기를 높게 평가한 사람들은 이후에 실제로 더 잘했다. 과신을 재던 자에 능력이 섞여 들어가 있었기 때문이다.",
+      "eyebrow": "Vol. 101 · Confounded with Ability",
+      "source": "Stephen A. Spiller, Widely Used Measures of Overconfidence Are Confounded with Ability(Management Science, 2026, DOI 10.1287/mnsc.2024.05184, Open Access) · Moore & Healy(2008)",
+      "cat": "성찰",
+      "tag": "#성찰 · Confounded with Ability",
+      "readTime": "10분",
+      "desc": "자기를 높게 본 사람들이 이후에 더 잘했다. 과신을 재던 자에 능력이 섞여 있었다.",
+      "tags": "#과신 #측정 #자기평가",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#262130",
+        "c2": "#0e0c13",
+        "accent": "#cab795",
+        "motif": "mixedin",
+        "sub": "편향이라 부른 구간에<br>능력이 들어 있다",
+        "src": "원전 · Spiller, Management Science(2026)"
+      },
+      "questions": [
+        "우리는 무엇을 과신이라 불렀나",
+        "자에 무엇이 섞여 있었나",
+        "그래도 남는 것은 무엇인가"
+      ]
     }
   ]
 }
