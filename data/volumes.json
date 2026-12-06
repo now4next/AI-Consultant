@@ -2754,6 +2754,34 @@
         "자에 무엇이 섞여 있었나",
         "그래도 남는 것은 무엇인가"
       ]
+    },
+    {
+      "vol": 102,
+      "file": "insight-vol-102.html",
+      "dir": "vol-102",
+      "title": "같은 옷이 같은 값을 하지 않았다",
+      "sub": "단정하게 입으라는 조언은 저임금 채용에서 가장 흔한 조언이다. 지원서 100만 건과 사전등록 실험이 그 조언의 수익률을 쟀더니 지원자에 따라 달랐다.",
+      "eyebrow": "Vol. 102 · An Ambiguous Proxy",
+      "source": "Tiantian Yang·Jiayi Bao·Tianna Barnes·Ming D. Leung, Looking the Part? How Candidates' Race and Attire Shape Employers' Hiring Decisions in a Low-Wage Labor Market(Administrative Science Quarterly, OnlineFirst 2026, DOI 10.1177/00018392261493033, Open Access)",
+      "cat": "사람",
+      "tag": "#사람 · An Ambiguous Proxy",
+      "readTime": "10분",
+      "desc": "정장을 입은 비율은 오히려 높았는데 전문적으로 보이지는 않았다. 지원서 100만 건의 기록이다.",
+      "tags": "#대리지표 #선발 #모호함",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#23282e",
+        "c2": "#0c0f12",
+        "accent": "#c9b68f",
+        "motif": "samereturn",
+        "sub": "같은 신호를 보내고<br>다른 값을 받는다",
+        "src": "원전 · Yang 외, ASQ(2026)"
+      },
+      "questions": [
+        "그 조언은 누구에게 듣나",
+        "자료는 무엇을 말했나",
+        "왜 같은 신호가 다르게 읽히나"
+      ]
     }
   ]
 }
