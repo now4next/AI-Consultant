@@ -2922,6 +2922,34 @@
         "고객은 몇 종류였나",
         "고치면 어떻게 되나"
       ]
+    },
+    {
+      "vol": 108,
+      "file": "insight-vol-108.html",
+      "dir": "vol-108",
+      "title": "아는 것 둘레로 모였다",
+      "sub": "단백질 53만 개의 실험 기록을 따라갔다. 예측 도구가 나온 뒤 첫 구조를 밝히는 실험은 줄고, 이미 아는 것을 딛는 실험은 늘었다.",
+      "eyebrow": "Vol. 108 · Deepen or Extend",
+      "source": "Myra Mohnen & Joshua S. Gans, How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2(NBER Working Paper 36045, 2026)",
+      "cat": "전략",
+      "tag": "#전략 · Deepen or Extend",
+      "readTime": "9분",
+      "desc": "예측 도구가 나온 뒤 첫 구조는 줄고 후속 실험은 늘었다. 탐색이 아는 것 둘레로 모였다.",
+      "tags": "#탐색 #상대비용 #도구도입",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#1b2630",
+        "c2": "#090d12",
+        "accent": "#c6b48b",
+        "motif": "cluster",
+        "sub": "두터워지는 자리와<br>비어 있는 자리",
+        "src": "원전 · NBER WP36045(2026)"
+      },
+      "questions": [
+        "도구가 생기면 어디로 가나",
+        "기록은 무엇을 보여 줬나",
+        "무엇이 비싸졌나"
+      ]
     }
   ]
 }
