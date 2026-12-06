@@ -2894,6 +2894,34 @@
         "자료는 무엇을 보여 줬나",
         "무엇이 그것을 상쇄했나"
       ]
+    },
+    {
+      "vol": 107,
+      "file": "insight-vol-107.html",
+      "dir": "vol-107",
+      "title": "편견 없는 손을 거쳐 전해졌다",
+      "sub": "표시된 평균 평점은 다음 평가의 기준점이 된다. 그래서 편향이 없는 고객도 차별적인 결과를 만들어 낸다.",
+      "eyebrow": "Vol. 107 · Discrimination Amplifiers",
+      "source": "Fei Teng·Tristan L. Botelho·K. Sudhir, Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform(Management Science, 2026, DOI 10.1287/mnsc.2024.04384)",
+      "cat": "사람",
+      "tag": "#사람 · Discrimination Amplifiers",
+      "readTime": "9분",
+      "desc": "표시된 평균이 다음 평가의 출발점이 된다. 편향 없는 고객이 차별적 결과를 만들어 냈다.",
+      "tags": "#평점 #기준점 #집계",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#242a2e",
+        "c2": "#0c1013",
+        "accent": "#c8b58e",
+        "motif": "anchored",
+        "sub": "바늘은 0에서<br>출발하지 않는다",
+        "src": "원전 · Teng 외(Mgmt Sci 2026)"
+      },
+      "questions": [
+        "표시된 점수는 무엇을 담고 있나",
+        "고객은 몇 종류였나",
+        "고치면 어떻게 되나"
+      ]
     }
   ]
 }
