@@ -2838,6 +2838,34 @@
         "토론장에서는 무슨 일이 있었나",
         "어떤 과제에서 갈리나"
       ]
+    },
+    {
+      "vol": 105,
+      "file": "insight-vol-105.html",
+      "dir": "vol-105",
+      "title": "쉰다섯 팀이 각자 최선을 냈다",
+      "sub": "국제 연구팀들이 독립적으로 만든 설득 개입 55종을 2만 명에게 동시에 돌렸다. 효과는 유의했고, 아주 작았다.",
+      "eyebrow": "Vol. 105 · Many Designs",
+      "source": "Armando Holzknecht·Rene Schwaiger·Xian Zhao 외, Fifty-five crowdsourced designs assessing carbon pricing support in the USA(Nature Human Behaviour, 2026)",
+      "cat": "전략",
+      "tag": "#전략 · Many Designs",
+      "readTime": "9분",
+      "desc": "쉰다섯 팀이 각자 최선의 설득 개입을 만들었다. 효과는 유의했고 1.7~2.4%p였다.",
+      "tags": "#설득 #효과크기 #다중설계",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#1f2a2c",
+        "c2": "#0a1011",
+        "accent": "#c7b58d",
+        "motif": "manydesigns",
+        "sub": "쉰다섯 개의 막대와<br>하나의 기대",
+        "src": "원전 · Nature Human Behaviour(2026)"
+      },
+      "questions": [
+        "왜 쉰다섯 번을 한꺼번에 했나",
+        "그 효과는 얼마나 작았나",
+        "만든 사람들은 무엇을 기대했나"
+      ]
     }
   ]
 }
