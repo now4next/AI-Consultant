@@ -2978,6 +2978,34 @@
         "도구를 치우자 무엇이 남았나",
         "우리는 어떻게 적어야 하나"
       ]
+    },
+    {
+      "vol": 110,
+      "file": "insight-vol-110.html",
+      "dir": "vol-110",
+      "title": "요건을 지우고도 뽑지 않았다",
+      "sub": "학위 요건을 없앤 일자리에 들어간 비대졸 노동자는 연 4,600달러를 더 벌었고 그 차이가 5년 넘게 유지됐다. 다만 요건을 지운 고용주 대부분은 비대졸을 더 뽑지 않았다.",
+      "eyebrow": "Vol. 110 · Only When They Follow Through",
+      "source": "Thomas Lyttelton·Dylan K. Nelson·Nathan Wilmers, Decredentialed jobs and upward mobility among non-college workers in the USA(Nature Human Behaviour, 2026)",
+      "cat": "사람",
+      "tag": "#사람 · Only When They Follow Through",
+      "readTime": "9분",
+      "desc": "학위 요건을 지운 공고는 10% 넘게 늘었고, 비대졸 채용은 1.2%p 움직였다.",
+      "tags": "#채용요건 #선언과실행 #이동성",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#222a2d",
+        "c2": "#0b0f12",
+        "accent": "#c8b68d",
+        "motif": "liftedbar",
+        "sub": "차단봉은 올라갔고<br>통로는 비어 있다",
+        "src": "원전 · Nature Human Behaviour(2026)"
+      },
+      "questions": [
+        "공고에서 무엇이 바뀌었나",
+        "들어간 사람에게는 얼마였나",
+        "1.2%p는 무엇을 말하나"
+      ]
     }
   ]
 }

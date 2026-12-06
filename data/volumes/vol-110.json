@@ -1,0 +1,49 @@
+{
+  "vol": 110,
+  "title": "요건을 지우고도 뽑지 않았다",
+  "sub": "학위 요건을 없앤 일자리에 들어간 비대졸 노동자는 연 4,600달러를 더 벌었고 그 차이가 5년 넘게 유지됐다. 다만 요건을 지운 고용주 대부분은 비대졸을 더 뽑지 않았다.",
+  "eyebrow": "Vol. 110 · Only When They Follow Through",
+  "kicker": "Lyttelton·Nelson·Wilmers · Nature Human Behaviour, 2026",
+  "koLead": "공고의 문장은 바뀌었고<br>채용은<br><em>1.2%p 움직였다</em>",
+  "koSub": "2011년부터 2021년까지 미국의 채용 공고와 행정 자료의 입사 기록 44만 6,500건을 연결했다. 학위를 요구하는 공고의 비중은 10% 넘게 줄었다.",
+  "deck": "들어간 사람에게는 값이 컸다. 조건을 맞춘 비교 집단보다 <em>12 로그 포인트</em>, 연 4,600달러쯤 더 벌었고 그 차이가 최소 5년 유지됐다. 고용주도 이득을 봤다. 요건을 없애면 인건비가 내려가기 때문이다.",
+  "pillars": [
+    ["The Announcement", "선언"],
+    ["What It Was Worth", "값"],
+    ["The Gap", "1.2%p"]
+  ],
+  "sourceTitle": "A Promising Tool, Conditionally",
+  "source": "Thomas Lyttelton·Dylan K. Nelson·Nathan Wilmers, Decredentialed jobs and upward mobility among non-college workers in the USA(Nature Human Behaviour, 2026)",
+  "cover": {
+    "kind": "gcover",
+    "c1": "#222a2d",
+    "c2": "#0b0f12",
+    "accent": "#c8b68d",
+    "motif": "liftedbar",
+    "sub": "차단봉은 올라갔고<br>통로는 비어 있다",
+    "src": "원전 · Nature Human Behaviour(2026)"
+  },
+  "takeaway": {
+    "h3": "효과가 없어서 멈춘 것이<br><em>아니었다</em>",
+    "p1": "들어간 사람은 연 4,600달러를 더 벌었고 고용주는 인건비를 아꼈다. 양쪽 모두에게 이득인 조치가 선언 단계에서 멈췄다. 그러니 값이 안 맞아서라는 설명으로는 이 간격이 설명되지 않는다.",
+    "p2": "공고의 문장을 고치는 사람과 지원서를 추리는 사람이 같지 않다. 형식 요건을 지워도 그 요건이 대신하던 짐작은 남고, 그 짐작은 어디에도 적혀 있지 않아 지울 수도 없다.",
+    "sig": "Nature Human Behaviour · 2026"
+  },
+  "home": {
+    "tldr": [
+      "2011~2021년 미국의 채용 공고를 행정 자료의 입사 기록 44만 6,500건과 연결했다. 그 기간에 학위를 요구하는 공고의 비중이 10% 넘게 줄었다.",
+      "요건을 없앤 일자리로 옮긴 비대졸 노동자는 한 번도 학위를 요구하지 않았던 일자리로 옮긴 비교 집단보다 12 로그 포인트, 연 4,600달러쯤 더 벌었고 그 차이가 최소 5년 유지됐다. 그렇게 채용된 사람은 흑인, 히스패닉, 여성일 확률이 더 높았다.",
+      "그런데 요건을 없앤 고용주 대부분은 비대졸을 더 뽑지 않았다. 비대졸 채용은 1.2%p 늘었다(95% 신뢰구간 0.5~2.0)."
+    ],
+    "readTime": "9분",
+    "tags": "#채용요건 #선언과실행 #이동성",
+    "cat": "사람",
+    "tag": "#사람 · Only When They Follow Through",
+    "desc": "학위 요건을 지운 공고는 10% 넘게 늘었고, 비대졸 채용은 1.2%p 움직였다."
+  },
+  "questions": [
+    "공고에서 무엇이 바뀌었나",
+    "들어간 사람에게는 얼마였나",
+    "1.2%p는 무엇을 말하나"
+  ]
+}
