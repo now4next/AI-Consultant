@@ -1730,7 +1730,24 @@ def motif_prefilled(accent="#d9c48f"):
     </svg>'''
 
 
-MOTIFS = {"prefilled": motif_prefilled, "samereturn": motif_samereturn, "mixedin": motif_mixedin, "relay": motif_relay, "scoped": motif_scoped, "nocontrol": motif_nocontrol, "trajectory": motif_trajectory, "twoways": motif_twoways, "flatline": motif_flatline,
+def motif_gainsplit(accent="#d9c48f"):
+    """One tool handed to everyone at the same moment; the lines leave together and do not stay together."""
+    return f'''<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M16 70 L46 70" fill="none" stroke="{accent}" stroke-width="2" opacity=".55"
+            stroke-linecap="round"/>
+      <path d="M46 26 L46 98" fill="none" stroke="{accent}" stroke-width="1.2" opacity=".28"
+            stroke-dasharray="3 4"/>
+      <path d="M46 70 L104 34" fill="none" stroke="{accent}" stroke-width="2.3" opacity=".95"
+            stroke-linecap="round"/>
+      <path d="M46 70 L104 66" fill="none" stroke="{accent}" stroke-width="2" opacity=".4"
+            stroke-linecap="round"/>
+      <circle cx="46" cy="70" r="3.4" fill="{accent}" opacity=".9"/>
+      <circle cx="104" cy="34" r="3" fill="{accent}" opacity=".9"/>
+      <circle cx="104" cy="66" r="3" fill="none" stroke="{accent}" stroke-width="1.5" opacity=".45"/>
+    </svg>'''
+
+
+MOTIFS = {"gainsplit": motif_gainsplit, "prefilled": motif_prefilled, "samereturn": motif_samereturn, "mixedin": motif_mixedin, "relay": motif_relay, "scoped": motif_scoped, "nocontrol": motif_nocontrol, "trajectory": motif_trajectory, "twoways": motif_twoways, "flatline": motif_flatline,
           "cadence": motif_cadence, "onegate": motif_onegate,
           "broken-ladder": motif_broken_ladder, "between": motif_between, "three-failures": motif_three_failures, "trellis": motif_trellis, "rewire": motif_rewire, "progress": motif_progress, "doors": motif_doors, "rethink": motif_rethink, "catchup": motif_catchup, "fork": motif_fork, "sensemaking": motif_sensemaking, "converge": motif_converge, "hourglass": motif_hourglass, "candor": motif_candor, "practice": motif_practice, "gap": motif_gap, "focus": motif_focus, "hierarchy": motif_hierarchy, "splitspeed": motif_splitspeed, "oneonone": motif_oneonone, "watch": motif_watch, "jagged": motif_jagged, "unplug": motif_unplug, "blueprint": motif_blueprint, "comfort": motif_comfort, "upflow": motif_upflow, "scale": motif_scale, "disclose": motif_disclose, "debt": motif_debt, "pulley": motif_pulley, "stamp": motif_stamp, "partition": motif_partition, "source": motif_source, "vasa": motif_vasa, "hangul": motif_hangul, "canal": motif_canal, "outsight": motif_outsight, "inquiry": motif_inquiry, "gate": motif_gate, "offload": motif_offload, "scatter": motif_scatter, "shadow": motif_shadow, "course": motif_course, "strata": motif_strata, "pair": motif_pair, "baseline": motif_baseline, "bend": motif_bend, "cord": motif_cord, "span": motif_span, "packed": motif_packed, "amp": motif_amp, "jcurve": motif_jcurve, "ties": motif_ties, "pump": motif_pump, "frontdoor": motif_frontdoor, "echo": motif_echo, "mismatch": motif_mismatch, "reorder": motif_reorder, "podium": motif_podium, "fattail": motif_fattail, "retain": motif_retain, "tipping": motif_tipping, "untallied": motif_untallied, "twopaths": motif_twopaths, "promote": motif_promote, "smoothed": motif_smoothed, "addbias": motif_addbias, "losthour": motif_losthour, "overprecise": motif_overprecise, "drawn": motif_drawn, "sidedoor": motif_sidedoor, "fitgap": motif_fitgap, "raisedbar": motif_raisedbar, "mic": motif_mic, "override": motif_override, "widen": motif_widen, "earlyscale": motif_earlyscale, "repeat": motif_repeat, "leash": motif_leash, "constraint": motif_constraint, "fourgates": motif_fourgates, "summoned": motif_summoned, "none": lambda accent=None: ""}
 

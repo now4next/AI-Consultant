@@ -2810,6 +2810,34 @@
         "숨긴 것이 아니라면 무엇인가",
         "무엇이 돌아오게 했나"
       ]
+    },
+    {
+      "vol": 104,
+      "file": "insight-vol-104.html",
+      "dir": "vol-104",
+      "title": "베껴 붙일 수 없는 일이었다",
+      "sub": "AI는 못하는 사람을 더 끌어올린다는 결과가 쌓여 있었다. 말로 겨루는 과제로 자리를 옮기자 방향이 뒤집혔다.",
+      "eyebrow": "Vol. 104 · Complementary to Ability",
+      "source": "Antonio Roldán-Monés, When GenAI Increases Inequality: Evidence from a University Debating Competition(Management Science, 2026, DOI 10.1287/mnsc.2025.01063). 설계와 수치는 같은 연구의 공개 워킹페이퍼판(EsadeEcPol 2024 · LSE POID WP096, 2025), 사전등록 AEARCTR-0011113",
+      "cat": "성장",
+      "tag": "#성장 · Complementary to Ability",
+      "readTime": "10분",
+      "desc": "AI가 평준화한다는 결과들이 쌓여 있었다. 말로 겨루는 과제에서는 반대로 갔다.",
+      "tags": "#생성형AI #격차 #과제종류",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#1d2a24",
+        "c2": "#0a110e",
+        "accent": "#cbb98b",
+        "motif": "gainsplit",
+        "sub": "같은 자리에서 출발해<br>같이 가지 않는다",
+        "src": "원전 · Roldán-Monés(Mgmt Sci 2026)"
+      },
+      "questions": [
+        "지금까지의 이야기는 무엇이었나",
+        "토론장에서는 무슨 일이 있었나",
+        "어떤 과제에서 갈리나"
+      ]
     }
   ]
 }
