@@ -2866,6 +2866,34 @@
         "그 효과는 얼마나 작았나",
         "만든 사람들은 무엇을 기대했나"
       ]
+    },
+    {
+      "vol": 106,
+      "file": "insight-vol-106.html",
+      "dir": "vol-106",
+      "title": "헛울린 쪽만 기억에 남는다",
+      "sub": "20만 명의 검사 100만 건을 봤다. 위양성을 한 번 받은 사람은 이후로 검사를 덜 받았고, 그 감소가 오래갔다.",
+      "eyebrow": "Vol. 106 · When Good Products Fail",
+      "source": "Dinara Akchurina & Avi Goldfarb, When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies(Management Science, 2026, DOI 10.1287/mnsc.2025.02654)",
+      "cat": "성찰",
+      "tag": "#성찰 · When Good Products Fail",
+      "readTime": "9분",
+      "desc": "위양성을 한 번 받은 사람은 이후로 덜 썼다. 잡아낸 사례가 가까이 있으면 그 효과가 줄었다.",
+      "tags": "#선별도구 #위양성 #도입",
+      "cover": {
+        "kind": "gcover",
+        "c1": "#262028",
+        "c2": "#100c12",
+        "accent": "#c9b690",
+        "motif": "falsealarm",
+        "sub": "울린 한 번과<br>조용했던 여러 날",
+        "src": "원전 · Akchurina & Goldfarb(2026)"
+      },
+      "questions": [
+        "도구가 제 일을 한 날은 어떻게 기록되나",
+        "자료는 무엇을 보여 줬나",
+        "무엇이 그것을 상쇄했나"
+      ]
     }
   ]
 }

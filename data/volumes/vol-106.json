@@ -1,0 +1,49 @@
+{
+  "vol": 106,
+  "title": "헛울린 쪽만 기억에 남는다",
+  "sub": "20만 명의 검사 100만 건을 봤다. 위양성을 한 번 받은 사람은 이후로 검사를 덜 받았고, 그 감소가 오래갔다.",
+  "eyebrow": "Vol. 106 · When Good Products Fail",
+  "kicker": "Akchurina & Goldfarb · Management Science, 2026",
+  "koLead": "도구가 제 일을 한 날은<br>아무 일도<br><em>일어나지 않는다</em>",
+  "koSub": "선별 도구는 드물지만 값비싼 사건을 잡으려고 만들어진다. 그래서 도입 초기에는 이득이 눈에 보이지 않는다. 경보가 울리지 않은 날은 기록에 남지 않고, 헛울린 날은 반나절을 잡아먹는다.",
+  "deck": "코로나 시기 캐나다의 대규모 직장 검사 프로그램을 봤다. 20만 271명, 검사 100만 건 이상. 위양성은 드물었고 <em>예측 가능한</em> 실패였는데도 사용을 꺾었다.",
+  "pillars": [
+    ["The Invisible Benefit", "보이지 않는 이득"],
+    ["Three Findings", "세 가지 결과"],
+    ["Make the Catch Visible", "잡아낸 것을 보이게"]
+  ],
+  "sourceTitle": "Rare but Salient",
+  "source": "Dinara Akchurina & Avi Goldfarb, When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies(Management Science, 2026, DOI 10.1287/mnsc.2025.02654)",
+  "cover": {
+    "kind": "gcover",
+    "c1": "#262028",
+    "c2": "#100c12",
+    "accent": "#c9b690",
+    "motif": "falsealarm",
+    "sub": "울린 한 번과<br>조용했던 여러 날",
+    "src": "원전 · Akchurina & Goldfarb(2026)"
+  },
+  "takeaway": {
+    "h3": "오탐을 줄이는 일만큼<br><em>잡아낸 것을 보이게 하는 일</em>",
+    "p1": "효과를 완화한 조건이 자료에 하나 있었다. 최근에 진짜 양성을 겪은 사업장이다. 도구가 실제로 무언가를 잡아낸 사례가 가까이에 있으면, 헛울림의 값이 덜 비싸게 느껴진다.",
+    "p2": "조직은 대개 반대로 돌아간다. 잡아낸 건은 조용히 처리되고 헛울린 건은 불평으로 올라온다. 그러면 체감 장부에는 비용만 적히고, 도구는 성능과 무관하게 버려진다.",
+    "sig": "Management Science · 2026"
+  },
+  "home": {
+    "tldr": [
+      "코로나 시기 캐나다의 직장 신속항원검사 프로그램에서 20만 271명과 검사 100만 건 이상을 분석했다. 당시 이 검사는 새로운 기술이었고, 값싸고 빠르지만 성능이 불확실했다.",
+      "본인이 위양성을 받으면 이후 검사 참여가 지속적으로 떨어졌다. 작은 사업장에서는 동료가 위양성을 받은 것만으로도 참여가 떨어졌다.",
+      "최근에 진짜 양성을 겪은 사업장에서는 그 부정적 효과가 유의하게 완화됐다. 도구의 이득을 보여 주는 생생한 국지적 증거가 실패의 체감 비용을 상쇄한다는 뜻이다."
+    ],
+    "readTime": "9분",
+    "tags": "#선별도구 #위양성 #도입",
+    "cat": "성찰",
+    "tag": "#성찰 · When Good Products Fail",
+    "desc": "위양성을 한 번 받은 사람은 이후로 덜 썼다. 잡아낸 사례가 가까이 있으면 그 효과가 줄었다."
+  },
+  "questions": [
+    "도구가 제 일을 한 날은 어떻게 기록되나",
+    "자료는 무엇을 보여 줬나",
+    "무엇이 그것을 상쇄했나"
+  ]
+}
